@@ -17,28 +17,28 @@
     {
       "id": "notification",
       "name": "Notification Tracking",
-      "version": "0.0.0",
-      "enabled": false,
+      "version": "1.0.0",
+      "enabled": true,
       "app": "com.qorpa.app.dev",
       "file": "Qorpa-Notifications-Dev.shortcut",
       "github_url": "https://github.com/houzifaAbuzaid/qorpa-shortcuts/releases/latest/download/Qorpa-Notifications-Dev.shortcut",
       "icloud_url": "",
       "minimum_ios_version": "27.0",
       "instructions_url": "",
-      "sha256": ""
+      "sha256": "0a75b78ed172ae5c4402320e2ce521ab2ec3dfd89a7c6ded3ce9835b94ee7594"
     },
     {
       "id": "wallet",
       "name": "Wallet Tracking",
-      "version": "0.0.0",
-      "enabled": false,
+      "version": "1.0.0",
+      "enabled": true,
       "app": "com.qorpa.app.dev",
       "file": "Qorpa-Wallet-Dev.shortcut",
       "github_url": "https://github.com/houzifaAbuzaid/qorpa-shortcuts/releases/latest/download/Qorpa-Wallet-Dev.shortcut",
       "icloud_url": "",
       "minimum_ios_version": "27.0",
       "instructions_url": "",
-      "sha256": ""
+      "sha256": "4840e8c76e9862dcdef0c289fb9385433f617de1aefe21c9f082035fe2394411"
     }
   ]
 }
