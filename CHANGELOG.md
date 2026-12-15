@@ -1,6 +1,8 @@
 # Changelog
 
 ## 1.0.0 additions (2026-12-15)
+- Prod files for Qorpa (`com.qorpa.app`): `Qorpa-SMS.shortcut`, `Qorpa-Notifications.shortcut`,
+  `Qorpa-Wallet.shortcut`. Same as the Dev files with the app id and name changed.
 - Wallet Tracking for Qorpa Dev, file `Qorpa-Wallet-Dev.shortcut`: Wallet, Any Card → Log card payment
   with Merchant, Amount and Card or Pass from the transaction. No card is preselected; the file holds no card data.
 - Notification Tracking for Qorpa Dev, file `Qorpa-Notifications-Dev.shortcut`: Notification → Log bank
